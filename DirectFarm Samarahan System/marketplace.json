@@ -1,0 +1,74 @@
+[
+    {
+        "productID": "P-101",
+        "itemName": "Pineapple",
+        "price": 5.5,
+        "stock": 50,
+        "status": "Verified",
+        "farmer": "luqman_farmer"
+    },
+    {
+        "productID": "P-102",
+        "itemName": "Bananas",
+        "price": 3.0,
+        "stock": 120,
+        "status": "Verified",
+        "farmer": "rara_farmer"
+    },
+    {
+        "productID": "P-103",
+        "itemName": "Ginger",
+        "price": 12.0,
+        "stock": 15,
+        "status": "Verified",
+        "farmer": "nana_farmer"
+    },
+    {
+        "productID": "P-104",
+        "itemName": "Sweet Corn",
+        "price": 2.5,
+        "stock": 80,
+        "status": "Verified",
+        "farmer": "jemah_farmer"
+    },
+    {
+        "productID": "P-105",
+        "itemName": "Red Chili",
+        "price": 15.0,
+        "stock": 25,
+        "status": "Verified",
+        "farmer": "fiqa_farmer"
+    },
+    {
+        "productID": "P-106",
+        "itemName": "Durian",
+        "price": 25.0,
+        "stock": 0,
+        "status": "Verified",
+        "farmer": "fiqa_farmer"
+    },
+    {
+        "productID": "P-107",
+        "itemName": "Mango",
+        "price": 12.0,
+        "stock": 0,
+        "status": "Verified",
+        "farmer": "luqman_farmer"
+    },
+    {
+        "productID": "P-108",
+        "itemName": "horn banana",
+        "price": 7.0,
+        "stock": 0,
+        "status": "Verified",
+        "farmer": "luqman_farmer"
+    },
+    {
+        "productID": "P-109",
+        "itemName": "Lemon",
+        "price": 12.0,
+        "stock": 0,
+        "status": "Verified",
+        "farmer": "far_farmer"
+    }
+]

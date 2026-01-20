@@ -1,0 +1,64 @@
+[
+    {
+        "orderID": "ORD-101",
+        "buyer": "mike_buyer",
+        "itemName": "Pineapple",
+        "qty": 10,
+        "status": "Delivered",
+        "farmer": "luqman_farmer",
+        "driver": "far_driver",
+        "totalPay": 56.65,
+        "distance": 15.0
+    },
+    {
+        "orderID": "ORD-102",
+        "buyer": "mike_buyer",
+        "itemName": "Pineapple",
+        "qty": 5,
+        "status": "Driver Assigned",
+        "farmer": "luqman_farmer",
+        "driver": "far_driver",
+        "totalPay": 28.32
+    },
+    {
+        "orderID": "ORD-103",
+        "buyer": "mike_buyer",
+        "itemName": "Pineapple",
+        "qty": 3,
+        "status": "Delivered",
+        "farmer": "luqman_farmer",
+        "driver": "far_driver",
+        "totalPay": 16.99,
+        "deliveryDistance": 12.0
+    },
+    {
+        "orderID": "ORD-104",
+        "buyer": "mike_buyer",
+        "itemName": "Ginger",
+        "qty": 2,
+        "status": "Pending",
+        "grossRevenue": 24.0,
+        "platformFee": 0.72,
+        "totalPay": 24.72,
+        "farmer": "nana_farmer",
+        "deliveryFee": 0.0,
+        "packingFee": 3.0,
+        "netPayout": 0.0
+    },
+    {
+        "orderID": "ORD-105",
+        "buyer": "mike_buyer",
+        "itemName": "Sweet Corn",
+        "qty": 40,
+        "status": "Delivered",
+        "grossRevenue": 100.0,
+        "platformFee": 3.0,
+        "totalPay": 103.0,
+        "farmer": "jemah_farmer",
+        "deliveryFee": 0.0,
+        "packingFee": 3.0,
+        "netPayout": 0.0,
+        "driver": "ahmad_driver",
+        "distance": 80.0
+    }
+]
